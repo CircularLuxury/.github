@@ -3,7 +3,7 @@
 
 At LOGO, we are building the future of collaborative economy, starting by innovating shared fashion.
 
-Most of our repositories are private, but you can get a hang of what we're doing by looking at our member's repos ;)
+Most of our repositories are private, but you can get a hang of what we're doing by looking at our member's repos, especially Open Source contributions ;)
 
 ## In the meantime
 You can check us out on:
